@@ -7,7 +7,7 @@
             <div class="animate-pulse-custom">💖</div>
             <div>in Montreal</div>
         </div>
-        <div class="flex items-center border-b-2 border-black">
+        <div class="flex items-center border-b-2 border-current">
             <button @click="scrollToTop">back to top</button>
             <Icon name="uil:arrow-up" size="24" />
         </div>

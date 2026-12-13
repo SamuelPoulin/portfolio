@@ -15,6 +15,11 @@ for (const width of [375, 700, 900, 1100, 1400, 1600]) {
             await expect(page).toHaveScreenshot({ fullPage: true });
         });
 
+        test("home dark", async ({ page }) => {
+            await page.getByRole("button", { name: "Switch to dark mode" }).click();
+            await expect(page).toHaveScreenshot({ fullPage: true });
+        });
+
         test("home with bagel", async ({ page }) => {
             await page.getByRole("button", { name: "Montréal" }).click();
             await expect(page).toHaveScreenshot({

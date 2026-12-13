@@ -15,11 +15,14 @@
             <NuxtLink to="#about">about</NuxtLink>
             <NuxtLink to="#skills">skills</NuxtLink>
         </div>
-        <NuxtLink
-            class="hidden underline sm:inline"
-            href="mailto:samuel-poulin@outlook.com"
-            >contact me</NuxtLink
-        >
+        <div class="flex items-center gap-2.5 sm:gap-6">
+            <NuxtLink
+                class="hidden underline sm:inline"
+                href="mailto:samuel-poulin@outlook.com"
+                >contact me</NuxtLink
+            >
+            <ColorModeToggle />
+        </div>
     </div>
 </template>
 
