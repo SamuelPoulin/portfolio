@@ -8,8 +8,6 @@ on:
 jobs:
   check:
     runs-on: ubuntu-latest
-    env:
-      GQL_HOST: https://cms.samuelpoulin.ca/api/graphql
     steps:
       - uses: actions/checkout@v7
       - uses: oven-sh/setup-bun@v2
