@@ -2,6 +2,7 @@
 export default defineNuxtConfig({
   compatibilityDate: "2025-07-15",
   devtools: { enabled: true },
+  $test: { devtools: { enabled: false } },
   modules: [
     "@nuxtjs/tailwindcss",
     "nuxt-graphql-client",

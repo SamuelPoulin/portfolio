@@ -2,6 +2,13 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer base {
+    html,
+    body {
+        @apply max-w-full overflow-x-hidden bg-white;
+    }
+}
+
 @layer utilities {
     .animate-pulse-custom {
         animation: pulse 2s infinite ease-in-out;

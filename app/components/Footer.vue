@@ -1,6 +1,6 @@
 <template>
     <div
-        class="flex flex-col-reverse md:flex-row items-center justify-between w-full gap-5 md:gap-0 py-12 md:py-0 md:h-24 text-lg"
+        class="flex flex-col-reverse items-center justify-between gap-5 py-12 text-lg md:h-24 md:flex-row md:py-0"
     >
         <div class="flex gap-2.5 select-none">
             <div>Made with</div>

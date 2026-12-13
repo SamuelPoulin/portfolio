@@ -8,7 +8,8 @@
     "start": "node .output/server/index.mjs",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
-    "postinstall": "nuxt prepare"
+    "postinstall": "nuxt prepare",
+    "test": "playwright test"
   },
   "dependencies": {
     "@nuxt/fonts": "1.2.2",
@@ -25,6 +26,7 @@
     "vue3-marquee": "^4.3.0"
   },
   "devDependencies": {
+    "@playwright/test": "1.65.0",
     "@types/three": "^0.187.0"
   }
 }

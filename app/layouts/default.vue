@@ -16,12 +16,3 @@
     </div>
 </template>
 
-<style>
-html,
-body {
-    max-width: 100%;
-    overflow-x: hidden;
-
-    background-color: #ffffff;
-}
-</style>

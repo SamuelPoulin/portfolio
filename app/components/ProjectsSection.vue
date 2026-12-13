@@ -7,24 +7,24 @@
         <SectionTitle># previous work</SectionTitle>
         <div class="flex gap-[50px] pb-[25px] overflow-x-scroll">
             <div
-                class="flex flex-col gap-2.5 min-w-[300px] w-[300px]"
+                class="flex w-[300px] shrink-0 flex-col gap-2.5 text-[20px]"
                 v-for="project of data?.Projects?.docs"
             >
                 <NuxtImg
                     v-if="project?.picture?.url"
-                    class="w-[300px] rounded-[10px]"
+                    class="rounded-[10px]"
                     :src="project.picture.url"
                     :alt="project.picture.alt"
                     format="webp"
                 />
-                <div class="flex flex-col gap-[15px] h-[250px]">
-                    <h3 class="m-0 font-medium text-[32px]">
+                <div class="flex h-[250px] flex-col gap-[15px] leading-6">
+                    <h3 class="font-medium text-[32px]/normal">
                         {{ project.name }}
                     </h3>
-                    <div class="font-normal text-[20px] leading-[24px]">
+                    <div>
                         {{ project.description }}
                     </div>
-                    <div class="font-normal text-[20px] leading-[24px]">
+                    <div>
                         <span>Built with </span>
                         <span>
                             {{
@@ -35,16 +35,14 @@
                         </span>
                     </div>
                 </div>
-                <div class="flex gap-5 text-[20px]">
+                <div class="flex gap-5 [&>a]:underline">
                     <NuxtLink
-                        class="underline"
                         v-if="project.url"
                         :href="project.url"
                         target="_blank"
                         >Visit</NuxtLink
                     >
                     <NuxtLink
-                        class="underline"
                         v-if="project.githubUrl"
                         :href="project.githubUrl"
                         target="_blank"

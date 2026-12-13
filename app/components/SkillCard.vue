@@ -1,27 +1,23 @@
 <template>
     <div
-        class="flex-shrink-0 w-[160px] bg-[#f5f5f5] rounded-[12px] p-[20px] border border-black/5 mx-[8px] max-lg:w-[140px] max-lg:p-[16px] max-md:w-[120px] max-md:p-[12px] max-md:mx-[6px]"
+        class="mx-1.5 flex w-[120px] shrink-0 flex-col items-center gap-2 rounded-xl border border-black/5 bg-neutral-100 p-3 md:mx-2 md:w-[140px] md:gap-3 md:p-4 lg:w-[160px] lg:p-5"
     >
-        <div class="flex flex-col items-center gap-[12px] max-md:gap-[8px]">
+        <div class="flex size-8 items-center justify-center md:size-9 lg:size-10">
+            <NuxtImg
+                class="max-h-full max-w-full object-contain"
+                :src="skill.logo?.url"
+                :alt="skill.logo?.alt"
+                format="webp"
+            />
+        </div>
+        <div class="text-center">
             <div
-                class="w-[40px] h-[40px] flex items-center justify-center max-lg:w-[36px] max-lg:h-[36px] max-md:w-[32px] max-md:h-[32px]"
+                class="mb-1 font-semibold text-[13px] text-black/90 md:text-[14px] lg:text-[15px]"
             >
-                <NuxtImg
-                    class="max-w-full max-h-full object-contain"
-                    :src="skill.logo?.url"
-                    :alt="skill.logo?.alt"
-                    format="webp"
-                />
+                {{ skill.name }}
             </div>
-            <div class="text-center">
-                <div
-                    class="font-semibold text-[15px] text-black/90 mb-[4px] max-lg:text-[14px] max-md:text-[13px]"
-                >
-                    {{ skill.name }}
-                </div>
-                <div class="text-[12px] text-black/50 max-md:text-[11px]">
-                    {{ skill.experience }}
-                </div>
+            <div class="text-[11px] text-black/50 md:text-[12px]">
+                {{ skill.experience }}
             </div>
         </div>
     </div>
