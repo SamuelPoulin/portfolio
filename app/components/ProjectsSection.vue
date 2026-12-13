@@ -7,7 +7,7 @@
         <SectionTitle># previous work</SectionTitle>
         <div class="flex gap-[50px] pb-[25px] overflow-x-scroll">
             <div
-                v-for="project of data?.Projects?.docs"
+                v-for="(project, index) of data?.Projects?.docs"
                 :key="project.id"
                 class="flex w-[300px] shrink-0 flex-col gap-2.5 text-[20px]"
             >
@@ -16,7 +16,12 @@
                     class="rounded-[10px]"
                     :src="project.picture.url"
                     :alt="project.picture.alt"
-                    format="webp"
+                    :format="isSvg(project.picture.url) ? undefined : 'webp'"
+                    width="300"
+                    height="500"
+                    densities="x1"
+                    :loading="index === 0 ? 'eager' : 'lazy'"
+                    :fetchpriority="index === 0 ? 'high' : undefined"
                 />
                 <div class="flex h-[250px] flex-col gap-[15px] leading-6">
                     <h3 class="font-medium text-[32px]/normal">
@@ -59,4 +64,6 @@
 const { data } = await useAsyncGql({
     operation: "projects",
 });
+
+const isSvg = (url: string) => /\.svg(\?|$)/.test(url);
 </script>

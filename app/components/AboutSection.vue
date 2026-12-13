@@ -11,6 +11,10 @@
                 :src="data?.AboutMe?.picture?.url"
                 :alt="data?.AboutMe?.picture?.alt"
                 format="webp"
+                width="350"
+                height="400"
+                densities="x1"
+                loading="lazy"
             />
             <div
                 class="flex flex-col gap-[25px] select-none text-[20px] md:gap-[50px] md:text-[40px]"

@@ -29,7 +29,7 @@
                 v-if="showBagel"
                 class="flex min-h-0 min-w-0 flex-1 items-center justify-center"
             >
-                <BagelScene />
+                <LazyBagelScene />
             </div>
         </div>
         <div class="flex gap-[25px] font-medium text-[20px] [&>a]:underline">

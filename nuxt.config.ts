@@ -25,6 +25,9 @@ export default defineNuxtConfig({
     fallback: "light",
     classSuffix: "",
   },
+  image: {
+    domains: ["cms.samuelpoulin.ca"],
+  },
   fonts: {
     families: [{ name: "Inter", provider: "google" }],
     defaults: {
