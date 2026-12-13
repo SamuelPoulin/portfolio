@@ -8,6 +8,10 @@
                 :src="skill.logo?.url ?? undefined"
                 :alt="skill.logo?.alt"
                 format="webp"
+                width="40"
+                height="40"
+                fit="inside"
+                loading="lazy"
             />
         </div>
         <div class="text-center">
@@ -16,7 +20,7 @@
             >
                 {{ skill.name }}
             </div>
-            <div class="text-[11px] text-black/50 dark:text-white/50 md:text-[12px]">
+            <div class="text-[11px] text-black/70 dark:text-white/60 md:text-[12px]">
                 {{ skill.experience }}
             </div>
         </div>
