@@ -4,7 +4,7 @@
         class="flex flex-col gap-2.5 pt-[30px] md:pt-0 2xl:pt-[80px]"
     >
         <a id="projects" />
-        <SectionTitle># previous work</SectionTitle>
+        <SectionTitle># side quests</SectionTitle>
         <div class="flex gap-[50px] pb-[25px] overflow-x-scroll">
             <div
                 v-for="(project, index) of data?.Projects?.docs"
