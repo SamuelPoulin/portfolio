@@ -3,7 +3,7 @@
         <TresCanvas
             :antialias="true"
             :alpha="true"
-            :clearAlpha="0"
+            :clear-alpha="0"
             :shadows="true"
         >
             <TresPerspectiveCamera

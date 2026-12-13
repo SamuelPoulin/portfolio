@@ -1,6 +1,7 @@
 query projects {
     Projects(sort: "rank") {
         docs {
+            id
             name
             description
             picture {

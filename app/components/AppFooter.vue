@@ -8,7 +8,7 @@
             <div>in Montreal</div>
         </div>
         <div class="flex items-center border-b-2 border-black">
-            <button v-on:click="scrollToTop">back to top</button>
+            <button @click="scrollToTop">back to top</button>
             <Icon name="uil:arrow-up" size="24" />
         </div>
         <div class="select-none font-semibold">

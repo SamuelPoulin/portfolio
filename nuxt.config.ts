@@ -10,6 +10,7 @@ export default defineNuxtConfig({
     "@nuxt/fonts",
     "@nuxt/icon",
     "@tresjs/nuxt",
+    "@nuxt/eslint",
   ],
   tailwindcss: {
     cssPath: "~/assets/css/tailwind.css",

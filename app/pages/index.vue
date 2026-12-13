@@ -1,8 +1,10 @@
 <template>
-    <LandingSection />
-    <ProjectsSection />
-    <AboutSection />
-    <SkillsSection />
+    <div>
+        <LandingSection />
+        <ProjectsSection />
+        <AboutSection />
+        <SkillsSection />
+    </div>
 </template>
 
 <script lang="ts" setup>

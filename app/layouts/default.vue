@@ -2,7 +2,7 @@
     <div class="flex flex-col px-[15px] sm:px-[50px]">
         <header>
             <slot name="header">
-                <Header />
+                <AppHeader />
             </slot>
         </header>
         <main>
@@ -10,7 +10,7 @@
         </main>
         <footer>
             <slot name="footer">
-                <Footer />
+                <AppFooter />
             </slot>
         </footer>
     </div>
