@@ -1,24 +1,24 @@
 <template>
-    <div class="flex flex-col pt-[100px] gap-[10px]">
+    <div class="flex flex-col gap-2.5 pt-[100px]">
         <a id="about" />
         <SectionTitle> # about me </SectionTitle>
         <div
-            class="flex gap-[150px] pr-[150px] max-lg:flex-col max-lg:gap-[50px] max-lg:pr-0 max-md:gap-[25px]"
+            class="flex flex-col gap-[25px] md:gap-[50px] lg:flex-row lg:gap-[150px] lg:pr-[150px]"
         >
             <NuxtImg
                 v-if="data?.AboutMe?.picture?.url"
-                class="min-w-[350px] w-[350px] max-sm:w-full object-cover rounded-[10px]"
+                class="w-[350px] min-w-[350px] rounded-[10px] object-cover max-sm:w-full"
                 :src="data?.AboutMe?.picture?.url"
                 :alt="data?.AboutMe?.picture?.alt"
                 format="webp"
             />
-            <div class="flex flex-col gap-[50px] max-md:gap-[25px] select-none">
-                <div class="font-medium text-[40px] max-md:text-[20px]">
+            <div
+                class="flex flex-col gap-[25px] select-none text-[20px] md:gap-[50px] md:text-[40px]"
+            >
+                <div class="font-medium">
                     {{ data?.AboutMe?.opener }}
                 </div>
-                <div
-                    class="text-[40px] leading-[50px] max-md:text-[20px] max-md:leading-[24px]"
-                >
+                <div class="leading-6 md:leading-[50px]">
                     {{ data?.AboutMe?.description }}
                 </div>
             </div>

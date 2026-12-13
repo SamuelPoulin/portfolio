@@ -1,7 +1,7 @@
 <template>
     <div
         v-if="shuffledSkills?.length"
-        class="flex flex-col py-[100px] gap-[30px] max-lg:py-[50px] max-md:py-[25px]"
+        class="flex flex-col gap-[30px] py-[25px] md:py-[50px] lg:py-[100px]"
     >
         <a id="skills" />
         <SectionTitle># things I picked up along the way</SectionTitle>
@@ -16,7 +16,7 @@
             </Vue3Marquee>
         </div>
 
-        <div class="lg:hidden flex flex-col gap-[16px] overflow-hidden">
+        <div class="flex flex-col gap-4 overflow-hidden lg:hidden">
             <Vue3Marquee
                 :duration="35"
                 :pause-on-hover="true"
@@ -45,7 +45,6 @@
 
 <script setup lang="ts">
 import { Vue3Marquee } from "vue3-marquee";
-
 const { data } = await useAsyncGql({
     operation: "skills",
 });

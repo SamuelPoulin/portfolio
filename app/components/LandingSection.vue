@@ -1,67 +1,48 @@
 <template>
     <div class="flex flex-col">
-        <div
-            class="flex flex-row min-h-[575px] max-md:min-h-[450px] max-md:flex-col"
-        >
-            <div class="flex flex-1 flex-col">
+        <div class="flex min-h-[450px] flex-col md:min-h-[575px] md:flex-row">
+            <div class="flex flex-1 flex-col select-none">
                 <h1
-                    class="pt-[100px] max-2xl:pt-[50px] max-lg:pt-[25px] max-md:pt-[15px] max-sm:pt-0 m-0 whitespace-nowrap select-none font-bold text-[112px] leading-[128px] max-2xl:text-[84px] max-2xl:leading-[96px] max-lg:text-[56px] max-lg:leading-[64px] max-md:text-[46px] max-md:leading-[52px] max-sm:text-[35px] max-sm:leading-[40px]"
+                    class="whitespace-nowrap font-bold text-[35px]/[40px] sm:pt-[15px] sm:text-[46px]/[52px] md:pt-[25px] md:text-[56px]/[64px] lg:pt-[50px] lg:text-[84px]/[96px] 2xl:pt-[100px] 2xl:text-[112px]/[128px]"
                 >
                     SAMUEL POULIN
                 </h1>
-                <h2
-                    class="m-0 select-none font-medium text-[40px] leading-[34px] max-2xl:text-[30px] max-lg:text-[30px] max-md:text-[24px] max-md:leading-[28px] max-sm:text-[20px] max-sm:leading-[23px]"
-                >
-                    {{ data?.LandingPageDescription?.description }}
-                </h2>
                 <div
-                    class="flex gap-[10px] max-2xl:gap-[5px] max-lg:gap-[5px] max-md:gap-[3px]"
+                    class="font-medium text-[20px]/[23px] sm:text-[24px]/[28px] md:text-[30px]/[34px] 2xl:text-[40px]/[34px]"
                 >
-                    <h2
-                        class="m-0 select-none font-medium text-[40px] max-2xl:text-[30px] max-2xl:leading-[34px] max-lg:text-[30px] max-md:text-[24px] max-md:leading-[28px] max-sm:text-[20px] max-sm:leading-[23px]"
+                    <p>{{ data?.LandingPageDescription?.description }}</p>
+                    <p
+                        class="flex items-center gap-[3px] md:gap-[5px] 2xl:gap-2.5 2xl:leading-[60px]"
                     >
                         based in
-                    </h2>
-                    <div
-                        class="flex items-center gap-[10px] max-2xl:gap-[5px] max-lg:gap-[5px] max-md:gap-[3px]"
-                    >
                         <button
-                            class="border-none bg-transparent underline font-medium tracking-tighter text-[40px] leading-[46px] cursor-pointer max-2xl:text-[30px] max-2xl:leading-[34px] max-lg:text-[30px] max-md:text-[24px] max-md:leading-[28px] max-sm:text-[20px] max-sm:leading-[23px]"
+                            class="underline tracking-tighter"
                             @click="showBagel = !showBagel"
                         >
                             {{ showBagel ? "the city of bagels" : "Montréal" }}
                         </button>
-                        <MontrealLogo
-                            class="max-2xl:w-[30px] max-2xl:h-[30px] max-lg:w-[20px] max-lg:h-[20px] max-md:w-[20px] max-md:h-[20px] max-sm:w-[20px] max-sm:h-[20px]"
-                        />
-                    </div>
+                        <MontrealLogo class="max-2xl:size-[30px] max-lg:size-5" />
+                    </p>
                 </div>
             </div>
             <div
                 v-if="showBagel"
-                class="flex flex-1 min-w-0 min-h-0 items-center justify-center"
+                class="flex min-h-0 min-w-0 flex-1 items-center justify-center"
             >
                 <BagelScene />
             </div>
         </div>
-        <div class="flex gap-[25px]">
+        <div class="flex gap-[25px] font-medium text-[20px] [&>a]:underline">
             <NuxtLink
                 v-if="data?.AboutMe?.resume?.url"
-                class="text-black font-medium text-[20px] underline"
                 :href="data?.AboutMe?.resume?.url"
                 target="_blank"
                 >Resume</NuxtLink
             >
-            <NuxtLink
-                class="text-black font-medium text-[20px] underline"
-                href="https://linkedin.com/in/samuel-poulin"
-                target="_blank"
+            <NuxtLink href="https://linkedin.com/in/samuel-poulin" target="_blank"
                 >LinkedIn</NuxtLink
             >
-            <NuxtLink
-                class="text-black font-medium text-[20px] underline"
-                href="https://github.com/samuelpoulin"
-                target="_blank"
+            <NuxtLink href="https://github.com/samuelpoulin" target="_blank"
                 >Github</NuxtLink
             >
         </div>
