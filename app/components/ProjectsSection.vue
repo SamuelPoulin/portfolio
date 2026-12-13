@@ -7,8 +7,9 @@
         <SectionTitle># previous work</SectionTitle>
         <div class="flex gap-[50px] pb-[25px] overflow-x-scroll">
             <div
-                class="flex w-[300px] shrink-0 flex-col gap-2.5 text-[20px]"
                 v-for="project of data?.Projects?.docs"
+                :key="project.id"
+                class="flex w-[300px] shrink-0 flex-col gap-2.5 text-[20px]"
             >
                 <NuxtImg
                     v-if="project?.picture?.url"

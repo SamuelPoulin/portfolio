@@ -10,7 +10,11 @@ export default defineNuxtConfig({
     "@nuxt/fonts",
     "@nuxt/icon",
     "@tresjs/nuxt",
+    "@nuxt/eslint",
   ],
+  runtimeConfig: {
+    public: { GQL_HOST: "https://cms.samuelpoulin.ca/api/graphql" },
+  },
   tailwindcss: {
     cssPath: "~/assets/css/tailwind.css",
   },

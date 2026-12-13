@@ -5,7 +5,7 @@
         <div class="flex size-8 items-center justify-center md:size-9 lg:size-10">
             <NuxtImg
                 class="max-h-full max-w-full object-contain"
-                :src="skill.logo?.url"
+                :src="skill.logo?.url ?? undefined"
                 :alt="skill.logo?.alt"
                 format="webp"
             />
@@ -24,7 +24,9 @@
 </template>
 
 <script setup lang="ts">
+import type { SkillsQuery } from "#gql";
+
 defineProps<{
-    skill: any;
+    skill: NonNullable<SkillsQuery["Skills"]>["docs"][number];
 }>();
 </script>
