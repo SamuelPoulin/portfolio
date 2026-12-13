@@ -7,7 +7,7 @@
         >
             <NuxtImg
                 v-if="data?.AboutMe?.picture?.url"
-                class="w-[350px] min-w-[350px] rounded-[10px] object-cover max-sm:w-full"
+                class="w-full shrink-0 rounded-[10px] object-cover sm:w-[350px]"
                 :src="data?.AboutMe?.picture?.url"
                 :alt="data?.AboutMe?.picture?.alt"
                 format="webp"
